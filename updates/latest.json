@@ -1,10 +1,10 @@
 {
-  "version": "1.5.0",
-  "build": 10500,
-  "publishedAt": "2026-11-18",
+  "version": "1.6.0",
+  "build": 10600,
+  "publishedAt": "2027-01-01",
   "minimumSystemVersion": "13.0",
-  "notes": "The Mac Dock stays hidden: changing a MangoBar setting, restarting or reopening no longer brings it back.",
-  "downloadURL": "https://github.com/mannnnnnnngo/Mangobar/releases/download/v1.5.0/mangobar-1.5.0.dmg",
-  "sha256": "6f48d83f127be66130b3cb0ef5ac8bad91de6cb71865d678dea80156ce3025f4",
-  "releasePage": "https://github.com/mannnnnnnngo/Mangobar/releases/tag/v1.5.0"
+  "notes": "The bar shows on every desktop again. It also comes back right away when you leave a fullscreen app, and pushing the pointer to the bottom edge brings it up over fullscreen apps.",
+  "downloadURL": "https://github.com/mannnnnnnngo/Mangobar/releases/download/v1.6.0/mangobar-1.6.0.dmg",
+  "sha256": "cedbad8403e635ca1b5f929350ddd655082be3b0fcbe111df07d39c123a8c340",
+  "releasePage": "https://github.com/mannnnnnnngo/Mangobar/releases/tag/v1.6.0"
 }
